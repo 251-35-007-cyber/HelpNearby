@@ -1,0 +1,69 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "System Administrator",
+      "email": "admin@helpnearby.local",
+      "phone": "",
+      "role": "ADMIN",
+      "password_hash": "850659d3ce6bbd9b99d3a2cc21c89368:3c63502f362634b68448f6734d939d408f6b19e07746f664ea614b8ea10c2b486db934851823752cc99e0e47c8edb3c97b94298646d5deca06b9eb7b0c2f9b35",
+      "created_at": "2026-12-13T16:11:13.529Z"
+    },
+    {
+      "id": 2,
+      "name": "Test Requester",
+      "email": "requester@example.test",
+      "phone": "01700000000",
+      "role": "REQUESTER",
+      "password_hash": "3dc96e6c047fafa5c023c61c77af4741:255746038dd95a86ecd055b999bb475555b23865548aedb22a5f831da87df8c4b198f5b34cee8be6fb9b09bb2fd10c037fa0816ae7bf54dc91029552d5adb52e",
+      "created_at": "2026-12-13T16:11:24.034Z"
+    },
+    {
+      "id": 3,
+      "name": "Test Helper",
+      "email": "helper@example.test",
+      "phone": "01800000000",
+      "role": "HELPER",
+      "password_hash": "16df3d96fa94e3127acf889cdc9ecbdf:e7d871824933386fda8390e1d2d895dc146f452da5c2c59d1f0eeb40def48fb0fac05b79a2ab7598598e612df32de4c5b7579e3468d8a92b830b05ff8109324e",
+      "created_at": "2026-12-13T16:11:24.126Z"
+    }
+  ],
+  "cases": [
+    {
+      "id": 1,
+      "case_code": "HN-78284038-191",
+      "requester_id": 2,
+      "title": "Urgent support demo",
+      "description": "Integration test",
+      "location": "Savar, Dhaka",
+      "priority": "HIGH",
+      "status": "IN_PROGRESS",
+      "created_at": "2026-12-13T16:11:24.038Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "case_id": 1,
+      "task_type": "BLOOD",
+      "details": "Blood group: B+ | Need 2 bags",
+      "status": "AVAILABLE",
+      "helper_id": null,
+      "accepted_at": null,
+      "updated_at": "2026-12-13T16:11:24.038Z"
+    },
+    {
+      "id": 2,
+      "case_id": 1,
+      "task_type": "AMBULANCE",
+      "details": "Pickup: Savar | Destination: Hospital",
+      "status": "IN_PROGRESS",
+      "helper_id": 3,
+      "accepted_at": "2026-12-13T16:11:24.129Z",
+      "updated_at": "2026-12-13T16:11:24.133Z"
+    }
+  ],
+  "nextUserId": 4,
+  "nextCaseId": 2,
+  "nextTaskId": 3
+}

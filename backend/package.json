@@ -1,0 +1,9 @@
+{
+  "name": "helpnearby-local-json",
+  "version": "2.1.0",
+  "private": true,
+  "description": "HelpNearby academic prototype using built-in Node.js modules and JSON storage",
+  "scripts": {
+    "start": "node ../server.js"
+  }
+}
